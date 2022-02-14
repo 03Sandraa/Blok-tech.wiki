@@ -1,5 +1,6 @@
 # Functionaliteiten
 
+Friendies bevat de volgende functionaliteiten:
 * Chat-, bel- en videobelfunctie.
 * Report gebruiker functie.
 * Aanmeld- en inlogfunctie.
