@@ -5,6 +5,8 @@
 * [Design & Styling](https://github.com/03Sandraa/Blok-tech/wiki/design)
 
 ## Configuration
+
+* [Configuratie Onderzoek](https://github.com/03Sandraa/Blok-tech/wiki/Configuratie-onderzoek)
 * [Version Control](https://github.com/03Sandraa/Blok-tech/wiki/git)
 * [Text Editor](https://github.com/03Sandraa/Blok-tech/wiki/editor)
 * [Command Line](https://github.com/03Sandraa/Blok-tech/wiki/cli)
