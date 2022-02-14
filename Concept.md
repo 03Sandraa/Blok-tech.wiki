@@ -1,6 +1,6 @@
 # Concept
 
-## De matching application
+## Friendies
 Friendies, een plek waar mensen met dezelfde interesses aan elkaar worden gematcht. Bij een match kunnen de mensen met elkaar praten, afspreken, activiteiten plannen en online gamen. 
 
 De applicatie werkt als volgt:
