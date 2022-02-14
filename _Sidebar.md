@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/03Sandraa/Blok-tech/wiki/concept)
-* [Job Stories](https://github.com/03Sandraa/Blok-tech/wiki/story)
+* [Job Stories & Requirements](https://github.com/03Sandraa/Blok-tech/wiki/Job-Story-en-Requirements)
 * [Requirements](https://github.com/03Sandraa/Blok-tech/wiki/requirements)
 * [Interface](https://github.com/03Sandraa/Blok-tech/wiki/interface)
 * [Design & Styling](https://github.com/03Sandraa/Blok-tech/wiki/design)
