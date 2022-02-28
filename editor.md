@@ -14,6 +14,15 @@ Thema's die zelf mijn voorkeur hebben:
 * Snazzy Light
 
 ## Extensies
+Om efficiënter code te schrijven zijn er verschillende hulpmidden ontwikkeld. Ik ben opzoek gegaan naar wat voor extensies er zijn en welke bruikbaar zijn voor mijn project.
 
 * **Live server** 
 bij eerder gebruik van VS Code heb ik veel gebruik gemaakt van Live server. Hierbij kan je eenvoudig met één klik je code bekijken in een locale server.
+
+* **Git History**
+hierbij kun je voorgaande commits, log, veranderingen en branches vergelijken. Deze extensie lijkt me erg bruikbaar in het team gedeelte.
+
+## Formatting and Linting
+
+* **Prettier**
+ 
