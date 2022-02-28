@@ -19,10 +19,20 @@ Om efficiënter code te schrijven zijn er verschillende hulpmidden ontwikkeld. I
 * **Live server** 
 bij eerder gebruik van VS Code heb ik veel gebruik gemaakt van Live server. Hierbij kan je eenvoudig met één klik je code bekijken in een locale server.
 
+* **HTML CSS Support**
+ook deze extensie heb ik al eerder gebruikt. Deze extensie vult HTML en CSS code aan (als suggestie), dit werkt erg fijn en snel.
+
 * **Git History**
 hierbij kun je voorgaande commits, log, veranderingen en branches vergelijken. Deze extensie lijkt me erg bruikbaar in het team gedeelte.
 
-## Formatting and Linting
+### Formatting en Linting
+Om je code goed te structureren en fouten te vinden, kun je formatting (voor structuur) en linting (voor debuggen) extensies gebruiken. 
 
-* **Prettier**
- 
+* **Beautify**
+een veel gebruikte extensie die javascript, JSON, CSS, Sass en HTML structureert.
+
+* **TODO Highlight**
+geeft een mogelijkheid om code te highlighten zodat het opvalt. Dit lijkt me erg bruikbaar omdat ik zo duidelijk de punten kan arceren waar ik nog wat mee moet doen.
+
+* **ESLint**
+een javascript linter die problemen helpt en verhelpt.
