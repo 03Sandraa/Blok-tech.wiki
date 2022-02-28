@@ -12,3 +12,8 @@ Thema's die zelf mijn voorkeur hebben:
 **Light-mode**
 * Monokai Light
 * Snazzy Light
+
+## Extensies
+
+* **Live server** 
+bij eerder gebruik van VS Code heb ik veel gebruik gemaakt van Live server. Hierbij kan je eenvoudig met één klik je code bekijken in een locale server.
