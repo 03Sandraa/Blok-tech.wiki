@@ -9,7 +9,7 @@ Licenties
 Markdown
   * https://www.markdownguide.org/basic-syntax/
 
-express
+Express
   * https://www.npmjs.com/package/express-handlebars
   * https://expressjs.com/en/guide/routing.html
 
@@ -17,3 +17,6 @@ Js
   * https://developer.mozilla.org/en-US/docs/Web/API
   * https://github.com/public-apis/public-apis
   * https://developer.mozilla.org/en-US/docs/Web/Events
+
+Other
+  * https://github.com/ryanmcdermott/clean-code-javascript#introduction
