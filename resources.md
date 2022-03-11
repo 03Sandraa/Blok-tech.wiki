@@ -17,9 +17,16 @@ Js
   * https://developer.mozilla.org/en-US/docs/Web/API
   * https://github.com/public-apis/public-apis
   * https://developer.mozilla.org/en-US/docs/Web/Events
+  * https://www.tutorialrepublic.com/javascript-tutorial/javascript-json-parsing.php#:~:text=In%20JavaScript%2C%20you%20can%20easily,will%20get%20a%20syntax%20error.
+  * https://dev.to/sanchithasr/how-to-add-modify-and-delete-javascript-object-literal-properties-49cd
+  * https://handlebarsjs.com/guide/#what-is-handlebars
+  * https://stackoverflow.com/questions/33613873/handlebars-js-how-to-use-variables-from-js-in-the-template
+
+MongoDB
+  * https://shabier.medium.com/web-development-crud-web-application-76f3b7ce127b
+  * https://www.youtube.com/watch?v=fbYExfeFsI0&t
+  * https://docs.mongodb.com/guides/server/update/
+  * https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb-how-to-get-connected-to-your-database
 
 Other
   * https://github.com/ryanmcdermott/clean-code-javascript#introduction
-  * https://shabier.medium.com/web-development-crud-web-application-76f3b7ce127b
-  * https://docs.mongodb.com/guides/server/update/
-  * https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb-how-to-get-connected-to-your-database
