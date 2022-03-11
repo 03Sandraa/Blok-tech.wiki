@@ -9,6 +9,9 @@ Licenties
 Markdown
   * https://www.markdownguide.org/basic-syntax/
 
+GitHub
+  * https://stackoverflow.com/questions/32074850/how-to-add-multiple-files-in-git-for-a-single-commit
+
 Express
   * https://www.npmjs.com/package/express-handlebars
   * https://expressjs.com/en/guide/routing.html
