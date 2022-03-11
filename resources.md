@@ -22,3 +22,4 @@ Other
   * https://github.com/ryanmcdermott/clean-code-javascript#introduction
   * https://shabier.medium.com/web-development-crud-web-application-76f3b7ce127b
   * https://docs.mongodb.com/guides/server/update/
+  * https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb-how-to-get-connected-to-your-database
