@@ -1,5 +1,9 @@
 # Text Editor
-Als tekst editor gebruik ik Visual Studio Code, om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
+Er zijn veel verschillende text editors beschikbaar. Ik gebruik op dit moment Visual Studio Code, maar heb een beetje rond gekeken naar alternatieve hierop. 
+
+
+
+Uiteindelijk heb ik er toch voor gekozen om Visual Studio Code te blijven gebruiken. Om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
 
 ## Thema's
 Om je code leesbaarder te maken is het mogelijk om verschillende thema's toe te voegen. Visual Studio code komt met een aantal standaard thema's en deze kun je aanvullen door andere thema's te installeren. Je kunt de thema's veranderen door op mac command+K en vervolgens command+T te drukken.
