@@ -4,10 +4,10 @@ Er zijn veel verschillende text editors beschikbaar. Ik gebruik op dit moment Vi
 |  | Visual Studio Code | Atom | Sublime Text |
 | ---- | ---- | ---- | ---- |
 | Kosten | ➕ gratis | ➕ gratis | ➖ $99 USD |
-| Compatible met win en Mac | ➕ ja | | ➕ ja | ➕ ja |
+| Compatible met win en Mac | ➕ ja | ➕ ja | ➕ ja |
 | Extensies | ➕ meer dan 30.000 | ➕ 9.216 | ➕ 5.247|
 | Customizable | ➕➕ | ➕➕ | ➕/➖ |
-| Unique selling point |  | Overzicht met de Git en GitHub gegevens | Het overzichtelijk maken van verhoudingen tussen de code |
+| Unique selling point | Highlighting, autocomplete en debugging van de code | Overzicht met de Git en GitHub gegevens | Het overzichtelijk maken van verhoudingen tussen de code |
 
 
 Uiteindelijk heb ik er toch voor gekozen om Visual Studio Code te blijven gebruiken. Om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
