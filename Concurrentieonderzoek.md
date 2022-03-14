@@ -50,4 +50,4 @@ Ik heb gekeken naar welke matchingapps er al bestaan, om daar elementen en idee√
 ***
 
 ## Conclusie
-Veel matching apps hebben veel gelijkenissen met elkaar. Het patroon dat ik hierbij zie is dat foto's vaak centraal staan, dit doen ze waarschijnlijk omdat een foto een goede eerste indruk geeft van een persoon. Ook hebben de meeste een zeer vergelijkbare moderne stijl. Dit ga ik meenemen in mijn eigen project. 
+Veel matching apps hebben veel gelijkenissen met elkaar. Het patroon dat ik hierbij zie is dat foto's vaak centraal staan, dit doen ze waarschijnlijk omdat een foto een goede eerste indruk geeft van een persoon. Ook hebben de meeste een zeer vergelijkbare moderne stijl, met vergelijkbare icoontjes. Dit ga ik meenemen in mijn eigen project. 
