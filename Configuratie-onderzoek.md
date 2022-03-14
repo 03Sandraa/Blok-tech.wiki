@@ -29,5 +29,5 @@ Voor dit project neem ik een MIT licence, hiervoor kies ik omdat het oke vind al
 Waar wijzig ik mijn code
 * Web interface (op github) - Ga ik gebruiken om mijn README en wiki te maken/bii te werken. Voor de rest is deze niet goed bruikbaar.
 * GLI (goed om het te leren) - Omdat ik nog nieuw ben in het programmeren op deze manier, begin ik dit project met het gebruik van GLI.
-* GUI (neemt veel werk uit handen, maar geeft minder duidelijke feedback) - Dit ga ik vooral gebruiken voor HTML en CSS.
+* GUI (neemt veel werk uit handen, maar geeft minder duidelijke feedback) - Dit ga ik gebruiken nadat ik een beetje snap waar ik met GLI mee bezig ben.
 
