@@ -1,6 +1,13 @@
 # Text Editor
 Er zijn veel verschillende text editors beschikbaar. Ik gebruik op dit moment Visual Studio Code, maar heb een beetje rond gekeken naar alternatieve hierop. 
 
+|  | Visual Studio Code | Atom | Sublime Text |
+| ---- | ---- | ---- | ---- |
+| Kosten | ➕ gratis | ➕ gratis | ➖ $99 USD |
+| Compatible met win en Mac | ➕ ja | | ➕ ja | ➕ ja |
+| Extensies | | ➕ 9.216 | |
+| Customizable | ➕➕ | ➕➕ |
+| Unique selling point |  | Overzicht met de Git en GitHub gegevens | Het overzichtelijk maken van verhoudingen tussen de code |
 
 
 Uiteindelijk heb ik er toch voor gekozen om Visual Studio Code te blijven gebruiken. Om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
