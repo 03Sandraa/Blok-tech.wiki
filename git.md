@@ -16,7 +16,7 @@ Maar wat zet je dan in je message? het is van belang om deze zo kort en duidelij
 | test | Bij een test code|
 | chore | Bij onderhoud aan de code |
 
-Als je dit weet kun je dit verwerken in je commit message, het handigste is om hiermee te beginnen. Het kan ook een leuke toevoeging zijn om een emoji hieraan toe te voegen.
+Als je dit weet kun je dit verwerken in je commit message, het handigste is om hiermee te beginnen, zo creeer . Het kan ook een leuke toevoeging zijn om een emoji hieraan toe te voegen.
 | | |
 | ---- | ---- |
 | :art: `:art:` | Voor styling|
