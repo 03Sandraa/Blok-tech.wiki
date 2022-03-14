@@ -5,8 +5,8 @@ Er zijn veel verschillende text editors beschikbaar. Ik gebruik op dit moment Vi
 | ---- | ---- | ---- | ---- |
 | Kosten | ➕ gratis | ➕ gratis | ➖ $99 USD |
 | Compatible met win en Mac | ➕ ja | | ➕ ja | ➕ ja |
-| Extensies | | ➕ 9.216 | |
-| Customizable | ➕➕ | ➕➕ |
+| Extensies | ➕ meer dan 30.000 | ➕ 9.216 | ➕ 5.247|
+| Customizable | ➕➕ | ➕➕ | ➕/➖ |
 | Unique selling point |  | Overzicht met de Git en GitHub gegevens | Het overzichtelijk maken van verhoudingen tussen de code |
 
 
