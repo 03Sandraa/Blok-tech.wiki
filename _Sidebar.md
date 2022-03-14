@@ -2,8 +2,8 @@
 * [Ideas & Concept](https://github.com/03Sandraa/Blok-tech/wiki/concept)
 * [Job Stories & Requirements](https://github.com/03Sandraa/Blok-tech/wiki/Job-Story-en-Requirements)
 * [Functionaliteiten](https://github.com/03Sandraa/Blok-tech/wiki/Functionaliteiten)
+* [Concurrentieonderzoek](https://github.com/03Sandraa/Blok-tech/wiki/Concurrentieonderzoek)
 * [Interface](https://github.com/03Sandraa/Blok-tech/wiki/interface)
-* [Design & Styling](https://github.com/03Sandraa/Blok-tech/wiki/design)
 
 ## Configuration
 
