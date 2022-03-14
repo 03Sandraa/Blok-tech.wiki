@@ -8,8 +8,8 @@
 ## Configuration
 
 * [Configuratie Onderzoek](https://github.com/03Sandraa/Blok-tech/wiki/Configuratie-onderzoek)
-* [Git en GitHub](https://github.com/03Sandraa/Blok-tech/wiki/git)
 * [Text Editor](https://github.com/03Sandraa/Blok-tech/wiki/editor)
+* [Git en GitHub](https://github.com/03Sandraa/Blok-tech/wiki/git)
 * [Command Line](https://github.com/03Sandraa/Blok-tech/wiki/cli)
 * [Coding standards](https://github.com/03Sandraa/Blok-tech/wiki/standards)
 * [Linters](https://github.com/03Sandraa/Blok-tech/wiki/linters)
