@@ -10,7 +10,7 @@ Er zijn veel verschillende text editors beschikbaar. Ik gebruik op dit moment Vi
 | Unique selling point | Highlighting, autocomplete en debugging van de code | Overzicht met de Git en GitHub gegevens | Het overzichtelijk maken van verhoudingen tussen de code | Stelt je in staat om via een visual interface code aan te passen |
 
 
-Uiteindelijk heb ik er toch voor gekozen om Visual Studio Code te blijven gebruiken. Om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
+Na het te hebben bekeken van verschillende text editors was ik niet overtuigd genoeg en heb ik er toch voor gekozen om Visual Studio Code te blijven gebruiken. Om dit programma optimaal te gebruiken heb ik onderzoek gedaan naar extensies.
 
 ## Thema's
 Om je code leesbaarder te maken is het mogelijk om verschillende thema's toe te voegen. Visual Studio code komt met een aantal standaard thema's en deze kun je aanvullen door andere thema's te installeren. Je kunt de thema's veranderen door op mac command+K en vervolgens command+T te drukken.
