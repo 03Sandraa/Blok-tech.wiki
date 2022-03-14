@@ -13,4 +13,4 @@ Friendies bevat de volgende functionaliteiten:
    * Mogelijkheid om te zien wanneer jij en je match tijd hebben om af te spreken.
 * Groep aanmaakfunctie.
 
-De functionaliteit waar ik me als eerst op ga focussen is profiel customization, vanuit daar ga ik verder kijken naar toevoegingen.
+De functionaliteit waar ik me als eerst op ga focussen is profiel customization vanuit een bestaand profiel, vanuit daar ga ik verder kijken naar toevoegingen.
