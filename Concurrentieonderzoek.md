@@ -34,3 +34,20 @@ Ik heb gekeken naar welke matchingapps er al bestaan, om daar elementen en idee√
 | Visueel erg sterk |  |
 | Foto's zijn prominent aanwezig |  |
 | Mogelijkheid om andere apps te koppelen zoals Instagram en Spotify |  |
+
+***
+
+**Wink**
+
+<img width="1001" alt="Schermafbeelding 2022-03-14 om 11 46 50" src="https://user-images.githubusercontent.com/90039351/158157246-554e1f93-0e00-4fae-8336-9d423d002d74.png">
+
+| Sterke punten | Zwakke punten |
+| ---- | ---- |
+| Navigatiebalk duidelijk op vrijwel elk scherm in beeld | Veel menuknoppen |
+| Je kan random aan iemand worden gematcht, zonder deze persoon te hebben geliked | |
+
+
+***
+
+## Conclusie
+Veel matching apps hebben veel gelijkenissen met elkaar. Het patroon dat ik hierbij zie is dat foto's vaak centraal staan, dit doen ze waarschijnlijk omdat een foto een goede eerste indruk geeft van een persoon. Ook hebben de meeste een zeer vergelijkbare moderne stijl. 
