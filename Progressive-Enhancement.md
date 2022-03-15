@@ -29,4 +29,5 @@ API's worden vaak ingezet bij progressive enhancement.
 
 ## Progressive Enhancement in mijn project
 
-In mijn project heb ik verschillende textareas en is het mogelijk om een foto toe te voegen. In de basis is het voor iedereen mogelijk om op de tekstvelden te klikken en vervolgens te typen en op de upload knop te klikken en een bestand te kiezen. 
+In mijn project heb ik verschillende textareas en is het mogelijk om een foto toe te voegen. In de basis is het voor iedereen mogelijk om op de tekstvelden te klikken (te activeren) en vervolgens te typen en op de upload knop te klikken (te activeren) en een bestand te kiezen. 
+Wanneer de browser het toe staat is het ook mogelijk om een foto naar het upload veld te slepen.
