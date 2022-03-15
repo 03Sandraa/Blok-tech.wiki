@@ -1,1 +1,2 @@
 # Progressive Enhancement
+Bij Progressive Enhancement is het de bedoeling om de essentiële content en functionaliteiten voor zo veel mogelijk mensen beschikbaar te maken en naarmate de beschikbare technologie toeneemt hier gebruik van worden gemaakt. Iedereen moet dus gebruik kunnen maken van de app/website, maar de manier waarop de gebruikers dit doen verschilt van elkaar. Niet iedereen heeft namelijk de nieuwste smartphone of de snelste computer, hier moet rekening mee worden gehouden, zodat de app/website niet alleen voor een selectief groepje gebruikers. 
