@@ -20,9 +20,12 @@ Express
   * https://www.npmjs.com/package/express-handlebars
   * https://expressjs.com/en/guide/routing.html
 
-Js
+API
   * https://developer.mozilla.org/en-US/docs/Web/API
   * https://github.com/public-apis/public-apis
+  * https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+
+Js
   * https://developer.mozilla.org/en-US/docs/Web/Events
   * https://www.tutorialrepublic.com/javascript-tutorial/javascript-json-parsing.php#:~:text=In%20JavaScript%2C%20you%20can%20easily,will%20get%20a%20syntax%20error.
   * https://dev.to/sanchithasr/how-to-add-modify-and-delete-javascript-object-literal-properties-49cd
