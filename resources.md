@@ -13,6 +13,7 @@ Markdown
 
 GitHub
   * https://stackoverflow.com/questions/32074850/how-to-add-multiple-files-in-git-for-a-single-commit
+  * https://dev.to/wordssaysalot/art-of-writing-a-good-commit-message-56o7
 
 Express
   * https://www.npmjs.com/package/express-handlebars
