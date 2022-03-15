@@ -16,13 +16,21 @@ Maar wat zet je dan in je message? het is van belang om deze zo kort en duidelij
 | test | Bij een test code|
 | chore | Bij onderhoud aan de code |
 
-Als je dit weet kun je dit verwerken in je commit message, het handigste is om hiermee te beginnen, zo creeer . Het kan ook een leuke toevoeging zijn om een emoji hieraan toe te voegen.
+Als je dit weet kun je dit verwerken in je commit message, het handigste is om hiermee te beginnen, zo creëer een overzichtelijk beeld van je voortgang. Het kan ook een leuke toevoeging zijn om een emoji hieraan toe te voegen.
 | | |
 | ---- | ---- |
-| :art: `:art:` | Bij het mooi maken |
+| :art: `:art:` | Bij formatting |
+| :lipstick: `:lipstick:` | Bij wijzigingen in je style sheat |
 | :sparkles: `:sparkles:` | Bij nieuwe feature |
 | :bug: `:bug:` | Bij bug fixes |
 | :fire: `:fire:` | Bij het weghalen van code |
+| :memo: `:memo:` | Bij het wijzigen van je documentatie |
+| :twisted_rightwards_arrows: `:twisted_rightwards_arrows:` | Bij het samenvoegen van branches |
+| :rewind: `:rewind:` | Bij het terugdraaien van de code |
+| :truck: `:truck:` | Bij het verplaatsen/het veranderen van de paths |
 
+Via [deze site](https://gitmoji.dev/) kun je eenvoudig emojis kopiëren voor je message.
 
-[Via deze site kun je eenvoudig emojis kopiëren voor je message](https://gitmoji.dev/)
+### Conclusie 
+Het is belangrijk om een goede en heldere commit message te schrijven, voor jezelf en voor je team. Het is dan ook verstandig om dit van tevoren goed te beschrijven hoe jij en/of je team dit gaat doen, dit voorkomt verwarring. Zo zou je ervoor kunnen kiezen om bijvoorbeeld alleen een emoji te gebruiken met daarachter een korte omschrijving. Als het maar duidelijk is en werkt voor jou. 
+Ik zelf heb in dit project nog geen gebruik gemaakt van de key-woorden of emojis, maar vind dit een handige toevoeging voor komende projecten.
