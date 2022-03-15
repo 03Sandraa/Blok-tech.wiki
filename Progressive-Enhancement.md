@@ -3,11 +3,11 @@ Bij Progressive Enhancement is het de bedoeling om de essentiële content en fun
 
 | Mogelijke omstandigheden waar je rekening mee moet houden |
 | ---- |
-| Beschikbare technieken |
-| Functiebeperkingen |
-| Verouderde software |
-| Resolutie |
-| Verbinding |
+| - Beschikbare technieken |
+| - Functiebeperkingen |
+| - Verouderde software |
+| - Resolutie |
+| - Verbinding |
 
 Doormiddel van feature detection wordt er gekeken of de browser waarin de app wordt getoond bepaalde code zou kunnen lezen. Zo kan er een optimale experience worden aangeboden aan de gebruiker. Een voorbeeld hiervan is bijvoorbeeld het direct kunnen delen van je locatie zonder dat je dat zelf moet invullen. Deze feature is niet voor iedereen beschikbaar en daarom is het verstandig om niet iedereen deze optie aan te bieden, dat zou kunnen leiden tot frustraties.
 
