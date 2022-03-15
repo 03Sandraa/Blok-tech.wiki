@@ -20,6 +20,8 @@
 ## Client-side
 * [JavaScript concepts](https://github.com/03Sandraa/Blok-tech/wiki/javascript)
 * [Component](https://github.com/03Sandraa/Blok-tech/wiki/component)
+* [Progressive Enhancement](https://github.com/03Sandraa/Blok-tech/wiki/Progressive-Enhancement)
+
 
 ## Meta 
 * [Feedback](https://github.com/03Sandraa/Blok-tech/wiki/feedback)
