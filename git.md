@@ -19,6 +19,10 @@ Maar wat zet je dan in je message? het is van belang om deze zo kort en duidelij
 Als je dit weet kun je dit verwerken in je commit message, het handigste is om hiermee te beginnen, zo creeer . Het kan ook een leuke toevoeging zijn om een emoji hieraan toe te voegen.
 | | |
 | ---- | ---- |
-| :art: `:art:` | Voor styling|
+| :art: `:art:` | Bij het mooi maken |
+| :sparkles: `:sparkles:` | Bij nieuwe feature |
+| :bug: `:bug:` | Bij bug fixes |
+| :fire: `:fire:` | Bij het weghalen van code |
+
 
 [Via deze site kun je eenvoudig emojis kopiëren voor je message](https://gitmoji.dev/)
