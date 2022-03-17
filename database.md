@@ -2,6 +2,8 @@
 
 Om Friendies te kunnen gebruiken moet er een database worden opgesteld. Deze database is als volgt opgebouwd:
 
+<img width="425" alt="Schermafbeelding 2022-03-17 om 15 43 28" src="https://user-images.githubusercontent.com/90039351/158831231-df0f3bb6-ce51-482b-9230-7520b70d5e05.png">
+
 | | |
 | ---- | ---- |
 | _id | dit is het id van het object en wordt standaard aan elk object gegeven |
