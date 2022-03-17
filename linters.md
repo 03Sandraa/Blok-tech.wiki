@@ -8,3 +8,4 @@ Linters zijn tools waarmee je je code kunt debuggen, zij checken je code op veel
 | configuration | Weinig | Gemiddeld | Veel |
 | Uitstraling | Verouderd | Niet oud noch nieuw | Modern |
 | Gebruikers gemak | Gemakkelijk | Gemiddeld | Ingewikkelder |
+| Compatible met node.js | ➕ Ja  | ➕ Ja | ➕ Ja |
