@@ -9,3 +9,6 @@ Linters zijn tools waarmee je je code kunt debuggen, zij checken je code op veel
 | Uitstraling | Verouderd | Niet oud noch nieuw | Modern |
 | Gebruikers gemak | Gemakkelijk | Gemiddeld | Ingewikkelder |
 | Compatible met node.js | ➕ Ja  | ➕ Ja | ➕ Ja |
+
+## Conclusie
+Hoe meer opties er beschikbaar zijn, hoe te ingewikkelder het wordt voor beginners. Wel is het zo dat je ook met de standaard instellingen al ver kan komen en de linters al goed kan gebruiken. Ik heb ervoor gekozen om ESLint te gebruiken om te kijken hoe deze mij bevalt.
