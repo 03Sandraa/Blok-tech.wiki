@@ -1,4 +1,4 @@
-# Templating
+# Templating engine
 In JavaScript is het mogelijk om templates te maken om zo sneller een HTML pagina te kunnen maken, zonder voor elke pagina een gedeelte van de code te hoeven kopiëren. Je kunt dit met verschillende templating engines doen waaronder: EJS, handlebars, Mustache, doT en nog vele andere.
 
 Laten we deze vier wat beter onder de loep nemen.
