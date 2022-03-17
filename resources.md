@@ -25,6 +25,14 @@ API
   * https://github.com/public-apis/public-apis
   * https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
 
+Templating engine
+  * https://expressjs.com/en/guide/using-template-engines.html#:~:text=A%20template%20engine%20enables%20you,to%20design%20an%20HTML%20page.
+  * https://github.com/janl/mustache.js
+  * https://handlebarsjs.com/installation/#npm-or-yarn-recommended
+  * https://olado.github.io/doT/
+  * https://ejs.co/
+  * https://colorlib.com/wp/top-templating-engines-for-javascript/
+
 Js
   * https://developer.mozilla.org/en-US/docs/Web/Events
   * https://www.tutorialrepublic.com/javascript-tutorial/javascript-json-parsing.php#:~:text=In%20JavaScript%2C%20you%20can%20easily,will%20get%20a%20syntax%20error.
