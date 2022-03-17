@@ -17,7 +17,7 @@ Ook heb je een main.handlebars nodig:
 ## CSS
 Voor de styling van de app is er gebruik gemaakt van CSS. Deze is ingedeeld in:
 
-Een root
+Een root, waarin alle CSS variabele staan
 
 <img width="445" alt="Schermafbeelding 2022-03-17 om 17 10 47" src="https://user-images.githubusercontent.com/90039351/158844169-bab767c2-0595-4038-b306-2f6a0152326a.png">
 
