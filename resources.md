@@ -52,5 +52,9 @@ MongoDB
   * https://docs.mongodb.com/guides/server/update/
   * https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb-how-to-get-connected-to-your-database
 
+Deployment
+  * https://www.digitalocean.com/
+  * https://dashboard.heroku.com/apps/friendies01
+
 Other
   * https://github.com/ryanmcdermott/clean-code-javascript#introduction
