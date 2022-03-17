@@ -16,6 +16,9 @@ GitHub
   * https://dev.to/wordssaysalot/art-of-writing-a-good-commit-message-56o7
   * https://cbea.ms/git-commit/
 
+CLI
+  * https://www.codecademy.com/article/command-line-commands
+
 Express
   * https://www.npmjs.com/package/express-handlebars
   * https://expressjs.com/en/guide/routing.html
