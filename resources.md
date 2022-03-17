@@ -40,6 +40,9 @@ Js
   * https://handlebarsjs.com/guide/#what-is-handlebars
   * https://stackoverflow.com/questions/33613873/handlebars-js-how-to-use-variables-from-js-in-the-template
 
+Linters
+  * https://gomakethings.com/javascript-linters/
+
 MongoDB
   * https://shabier.medium.com/web-development-crud-web-application-76f3b7ce127b
   * https://www.youtube.com/watch?v=fbYExfeFsI0&t
