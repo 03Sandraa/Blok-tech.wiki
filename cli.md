@@ -3,7 +3,7 @@ Command line is een tekst interface op je computer die commando gericht is. Het 
 
 Commando's die vaak worden gebruikt:
 |  |  |  |
-| ----- | ---- | ---- |
+| ------- | ---- | ---- |
 | cd | `$ cd Desktop/` | Verplaatst je naar je desktop (alleen wanneer je desktop onder je huidige positie hebt zitten) |
 | cd .. | `$ cd ..` | Verplaatst je één niveau hoger |
 | ls | `$ ls` | Toont een lijst met alle onderliggende mappen en bestanden |
