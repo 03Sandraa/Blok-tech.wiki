@@ -6,7 +6,6 @@
 * [Interface](https://github.com/03Sandraa/Blok-tech/wiki/interface)
 
 ## Configuration
-
 * [Configuratie Onderzoek](https://github.com/03Sandraa/Blok-tech/wiki/Configuratie-onderzoek)
 * [Text Editor](https://github.com/03Sandraa/Blok-tech/wiki/editor)
 * [Git en GitHub](https://github.com/03Sandraa/Blok-tech/wiki/git)
@@ -14,16 +13,15 @@
 * [Coding standards](https://github.com/03Sandraa/Blok-tech/wiki/standards)
 * [Linters](https://github.com/03Sandraa/Blok-tech/wiki/linters)
 * [Deployment](https://github.com/03Sandraa/Blok-tech/wiki/deployment)
+
 ## Server-side
 * [Templating engine](https://github.com/03Sandraa/Blok-tech/wiki/templating)
 * [Database structure](https://github.com/03Sandraa/Blok-tech/wiki/database)
-## Client-side
-* [JavaScript concepts](https://github.com/03Sandraa/Blok-tech/wiki/javascript)
-* [Component](https://github.com/03Sandraa/Blok-tech/wiki/component)
-* [Progressive Enhancement](https://github.com/03Sandraa/Blok-tech/wiki/Progressive-Enhancement)
 
+## Client-side
+* [Progressive Enhancement](https://github.com/03Sandraa/Blok-tech/wiki/Progressive-Enhancement)
+* [Component](https://github.com/03Sandraa/Blok-tech/wiki/component)
 
 ## Meta 
 * [Feedback](https://github.com/03Sandraa/Blok-tech/wiki/feedback)
-* [Progress](https://github.com/03Sandraa/Blok-tech/wiki/progress)
 * [Resources](https://github.com/03Sandraa/Blok-tech/wiki/resources)
