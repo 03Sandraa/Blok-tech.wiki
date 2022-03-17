@@ -1,5 +1,8 @@
 # Git en GitHub
 
+## Branches
+Wanneer je in GitHub een nieuwe repository aanmaakt wordt er een main branche gemaakt, deze wordt getoond wanneer iemand op je repository klikt. Het is in GitHub mogelijk om verschillende branches toe te voegen, dit heeft als doel om verschillende versies van het zelfde bestand te kunnen hebben zonder dat je automatisch het bestand in de main aanpast. Dit kun je bijvoorbeeld doen als je werk nog niet geschikt is voor het publiek of als je samen werkt in een team. Bestanden uit verschillende branches kunnen worden samengevoegd doormiddel van een `pull` request.
+
 ## Commit messages
 
 Wanneer je een bestand heb gewijzigd, ga je de vervolgens pushen naar GitHub. Het is hierbij van belang om aan te geven wat je veranderd. Hierdoor kun je bijvoorbeeld als er iets fout gaat makkelijk terug naar het moment voor de wijziging. Als je in team verband werkt is dit een erg belangrijk onderdeel. Het is voor je team van belang om te weten wat en wanneer er iets is veranderd. Wanneer je 1 kleine verandering heb gedaan kun je via `git commit -m "message"` een bericht aan je push meegeven. Als je meerdere veranderingen heb doorgevoerd is het belangrijk om per bestand aan te geven wat je hebt veranderd, dit kun je doen met behulp van `git commit index.js -m "message"`. Dit kan je voor alle bestanden apart doen. Het is echter efficiënter om bestanden die dezelfde message krijgen tegelijk in te voeren, dit doe je door alle gewenste bestanden op te sommen zoals: `git commit index.js test.txt test.txt -m "message"`. 
