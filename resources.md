@@ -15,6 +15,7 @@ GitHub
   * https://stackoverflow.com/questions/32074850/how-to-add-multiple-files-in-git-for-a-single-commit
   * https://dev.to/wordssaysalot/art-of-writing-a-good-commit-message-56o7
   * https://cbea.ms/git-commit/
+  * https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches
 
 CLI
   * https://www.codecademy.com/article/command-line-commands
