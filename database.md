@@ -11,3 +11,12 @@ Om Friendies te kunnen gebruiken moet er een database worden opgesteld, zodat de
 | Profielfoto | Deze wordt toegevoegd wanneer er een foto wordt toegevoegd. Deze naar komt voort uit de bestandsnaam die aan het bestand wordt toegekend wanneer deze geüpload wordt. |
 | Roepnaam | Deze wordt toegevoegd wanneer er een naam wordt ingevuld en de variabele is gelijk aan deze invoer. |
 | Omschrijving | Deze wordt toegevoegd wanneer er een naam wordt ingevuld en de variabele is gelijk aan deze invoer. |
+
+## Eigen database koppelen
+Om een eigen database te koppelen aan Friendies is het van belang om een eigen `.env` bestand aan te maken, met daarin de volgende gegevens:
+```
+DB_URI=insertUriDatabase
+DB_NAMEDATABASE=insertNameDatabase
+DB_NAMECOLLECTION=insertNameCollection
+```
+Wanneer dit is aangemaakt zal de app verbinding maken met uw eigen database.
