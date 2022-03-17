@@ -42,6 +42,9 @@ Js
 
 Linters
   * https://gomakethings.com/javascript-linters/
+  * https://www.jslint.com/
+  * https://jshint.com/
+  * https://eslint.org/
 
 MongoDB
   * https://shabier.medium.com/web-development-crud-web-application-76f3b7ce127b
