@@ -11,3 +11,7 @@ Commando's die vaak worden gebruikt:
 | ls -l | `$ ls -l` | Toont een uitgebreidere lijst met alle onderliggende mappen en bestanden |
 | ls -al | `$ ls -al` | Een combinatie van de twee punten hierboven |
 | cp | `$ cp test.txt voorbeeld/` | Kopieert test.txt en plaatst deze in de map voorbeeld |
+| mv | `$ mv test.txt voorbeeld/` | Verplaatst test.txt naar de map voorbeeld |
+| rm | `$ rm test.txt` | Verwijdert test.txt |
+| rm -r | `$ rm -r voorbeeld` | Verwijdert de map voorbeeld en alle onderliggende bestanden |
+| touch | `$ touch test.txt` | Maakt test.txt bestand aan |
