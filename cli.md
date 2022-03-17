@@ -15,3 +15,5 @@ Commando's die vaak worden gebruikt:
 | rm | `$ rm test.txt` | Verwijdert test.txt |
 | rm -r | `$ rm -r voorbeeld` | Verwijdert de map voorbeeld en alle onderliggende bestanden |
 | touch | `$ touch test.txt` | Maakt test.txt bestand aan |
+
+Bij verschillende commando's krijg je geen feedback terug, dit betekend dat het commando succesvol is uitgevoerd. CLI geeft bij errors altijd feedback in de vorm van een error melding. 
