@@ -1,3 +1,16 @@
-Welkom bij de wiki van blok tech!
+# Welkom bij de wiki van Friendies!
 
-In blok tech ga ik aan de slag met een feature voor een matching application. Ik ben hierin vrij om te kiezen wat voor feature ik ga maken en mag ik zelf bedenken voor wat voor matching application in dat ga doen. In deze wiki ga ik het proces vast leggen en mijn gemaakte stappen uitwerken.
+Friendies is een matching applicatie die mensen met dezelfde interesses aan elkaar matcht. Bij een match kunnen de mensen met elkaar praten, afspreken, activiteiten plannen en online gamen. 
+In deze wiki is alles te lezen over Friendies en de gedane onderzoeken.
+
+
+***
+
+## Feature
+Bij friendies is het op dit moment mogelijk om je huidige profiel te bekijken en daar aanpassingen in te maken. Zo kun je je naam, omschrijving en profielfoto wijzigen.
+|  |
+| ------------- |
+| Naam toevoegen en aanpassen | 
+| Omschrijving toevoegen en aanpassen |
+| Profielfoto toevoegen en aanpassen |
+
