@@ -6,12 +6,14 @@ Voordelen
   * Laagdrempeliger.
   * Te koppelen met GitHub, met optie tot synchroon deployment (de live versie update wanneer je iets pusht naar GitHub).
   * Via command line en via de website te installeren.
+
 Nadelen
   * Foutmeldingen/error messages zijn alleen via de command line zichtbaar.
 
 ## DigitalOcean
 Voordelen
   * Veel configuratie opties.
+
 Nadelen
   * Hoger instapniveau (kost beginners veel tijd).
 
