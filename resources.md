@@ -44,6 +44,7 @@ Js
   * https://handlebarsjs.com/guide/#what-is-handlebars
   * https://stackoverflow.com/questions/33613873/handlebars-js-how-to-use-variables-from-js-in-the-template
   * https://css-tricks.com/drag-and-drop-file-uploading/
+  * https://jsfiddle.net/SupunKavinda/vfxdwtpc/5/
   * https://www.youtube.com/watch?v=Wtrin7C4b7w
 
 Linters
