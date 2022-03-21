@@ -67,3 +67,4 @@ Deployment
 
 Other
   * https://github.com/ryanmcdermott/clean-code-javascript#introduction
+  * https://codepen.io/robertspier/pen/mdqqKEY
