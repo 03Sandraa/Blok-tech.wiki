@@ -43,6 +43,7 @@ Js
   * https://dev.to/sanchithasr/how-to-add-modify-and-delete-javascript-object-literal-properties-49cd
   * https://handlebarsjs.com/guide/#what-is-handlebars
   * https://stackoverflow.com/questions/33613873/handlebars-js-how-to-use-variables-from-js-in-the-template
+  * https://css-tricks.com/drag-and-drop-file-uploading/
   * https://www.youtube.com/watch?v=Wtrin7C4b7w
 
 Linters
