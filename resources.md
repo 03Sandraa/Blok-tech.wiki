@@ -28,6 +28,7 @@ API
   * https://developer.mozilla.org/en-US/docs/Web/API
   * https://github.com/public-apis/public-apis
   * https://www.salesforce.com/nl/blog/2019/10/wat-is-een-api.html
+  * https://developer.mozilla.org/en-US/docs/Web/API/HTML_Drag_and_Drop_API
 
 Templating engine
   * https://expressjs.com/en/guide/using-template-engines.html#:~:text=A%20template%20engine%20enables%20you,to%20design%20an%20HTML%20page.
