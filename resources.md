@@ -46,6 +46,7 @@ Js
   * https://css-tricks.com/drag-and-drop-file-uploading/
   * https://jsfiddle.net/SupunKavinda/vfxdwtpc/5/
   * https://www.youtube.com/watch?v=Wtrin7C4b7w
+  * https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
 Linters
   * https://gomakethings.com/javascript-linters/
