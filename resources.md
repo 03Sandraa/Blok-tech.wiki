@@ -10,6 +10,7 @@ Markdown
   * https://www.markdownguide.org/basic-syntax/
   * https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
   * https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-and-highlighting-code-blocks
+  * https://www.markdownguide.org/basic-syntax/
 
 GitHub
   * https://stackoverflow.com/questions/32074850/how-to-add-multiple-files-in-git-for-a-single-commit
